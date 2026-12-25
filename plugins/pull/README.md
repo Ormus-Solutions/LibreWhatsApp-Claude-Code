@@ -18,6 +18,13 @@ Last-seen state lives in `~/.claude/wa-state/pull/` (`PULL_STATE_DIR`). The `ds`
 - Tracks last-seen state per chat, so repeat pulls show only new messages.
 - Slices large histories through a subagent to keep your context small.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreWhatsApp-Claude-Code
+/plugin install pull@libre-whatsapp
+```
+
 ## Usage
 
 ```
