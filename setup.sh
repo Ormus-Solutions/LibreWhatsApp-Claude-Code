@@ -4,7 +4,7 @@
 # Registers this checkout as a Claude Code plugin marketplace and installs its
 # plugins through the Claude Code CLI, so Claude Code actually loads them.
 # It does the same thing as running, inside Claude Code:
-#   /plugin marketplace add HermeticOrmus/LibreWhatsApp-Claude-Code
+#   /plugin marketplace add Ormus-Solutions/LibreWhatsApp-Claude-Code
 #   /plugin install <plugin>@libre-whatsapp
 #
 # With --grok it installs into Grok Build through the grok CLI instead, the
@@ -120,7 +120,7 @@ if (( GROK )); then
 
   echo
   echo "Installed ${#SELECTED[@]} plugin(s) into Grok Build from $GROK_MK. Restart Grok Build to load them."
-  echo "Tell us what worked and what is missing: https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code/issues/new?template=feedback.yml"
+  echo "Tell us what worked and what is missing: https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code/issues/new?template=feedback.yml"
   next_steps
   exit 0
 fi
@@ -147,5 +147,5 @@ done
 
 echo
 echo "Installed ${#SELECTED[@]} plugin(s) from $MARKETPLACE. Restart Claude Code to load them."
-echo "Tell us what worked and what is missing: https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code/issues/new?template=feedback.yml"
+echo "Tell us what worked and what is missing: https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code/issues/new?template=feedback.yml"
 next_steps

@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code/stargazers"><img src="https://img.shields.io/github/stars/HermeticOrmus/LibreWhatsApp-Claude-Code?style=flat-square&color=aa8142" alt="Stars" /></a>
-  <a href="https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code/blob/main/LICENSE"><img src="https://img.shields.io/github/license/HermeticOrmus/LibreWhatsApp-Claude-Code?style=flat-square&color=aa8142" alt="License" /></a>
+  <a href="https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code/stargazers"><img src="https://img.shields.io/github/stars/Ormus-Solutions/LibreWhatsApp-Claude-Code?style=flat-square&color=aa8142" alt="Stars" /></a>
+  <a href="https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Ormus-Solutions/LibreWhatsApp-Claude-Code?style=flat-square&color=aa8142" alt="License" /></a>
   <img src="https://img.shields.io/badge/Messaging-aa8142?style=flat-square&logo=whatsapp&logoColor=white" alt="Messaging" />
   <img src="https://img.shields.io/badge/Claude_Code-aa8142?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
 </p>
@@ -49,7 +49,7 @@ voice note ──► /transcribe (local Whisper) ──┐
 ### Install from Claude Code
 
 ```
-/plugin marketplace add HermeticOrmus/LibreWhatsApp-Claude-Code
+/plugin marketplace add Ormus-Solutions/LibreWhatsApp-Claude-Code
 /plugin install pull@libre-whatsapp
 /plugin install push@libre-whatsapp
 ```
@@ -57,7 +57,7 @@ voice note ──► /transcribe (local Whisper) ──┐
 `grab` and `transcribe` install the same way. From a terminal, the equivalent is:
 
 ```bash
-claude plugin marketplace add HermeticOrmus/LibreWhatsApp-Claude-Code
+claude plugin marketplace add Ormus-Solutions/LibreWhatsApp-Claude-Code
 claude plugin install pull@libre-whatsapp
 ```
 
@@ -68,7 +68,7 @@ Or clone the repo and let `setup.sh` register the marketplace and install all fo
 Grok Build reads the same plugin folders. Add the marketplace, then install any of the four by name:
 
 ```bash
-grok plugin marketplace add HermeticOrmus/LibreWhatsApp-Claude-Code
+grok plugin marketplace add Ormus-Solutions/LibreWhatsApp-Claude-Code
 grok plugin install pull@LibreWhatsApp-Claude-Code --trust
 grok plugin install push@LibreWhatsApp-Claude-Code --trust
 ```
@@ -76,7 +76,7 @@ grok plugin install push@LibreWhatsApp-Claude-Code --trust
 Grok asks you to trust a plugin before it installs it; `--trust` is that answer. To install one plugin straight from its folder, without the marketplace:
 
 ```bash
-grok plugin install HermeticOrmus/LibreWhatsApp-Claude-Code#plugins/pull --trust
+grok plugin install Ormus-Solutions/LibreWhatsApp-Claude-Code#plugins/pull --trust
 ```
 
 From a clone, `./setup.sh --grok` installs all four into Grok Build, with the same `--only`, `--list`, and `--uninstall` options. The registry and state files are the same ones Claude Code uses. Two limits are known and tracked in [LEDGER.md](LEDGER.md): the commands read their skill and helper scripts through `${CLAUDE_PLUGIN_ROOT}`, which Grok Build documents for hooks only, so they have not been verified in a live Grok session yet; and LibreSessionFlow also ships a plugin named `grab`, which a bare `grok plugin uninstall grab` cannot tell apart from this one.
@@ -84,7 +84,7 @@ From a clone, `./setup.sh --grok` installs all four into Grok Build, with the sa
 ### From a clone
 
 ```bash
-git clone https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code.git ~/projects/LibreWhatsApp-Claude-Code
+git clone https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code.git ~/projects/LibreWhatsApp-Claude-Code
 cd ~/projects/LibreWhatsApp-Claude-Code
 ./setup.sh
 cp registry.example.json ~/.claude/wa-registry.json   # then fill it in
@@ -124,19 +124,19 @@ Anyone in a chat can write text aimed at the model instead of at you. The skills
 
 ## Sibling repos
 
-Part of the Libre-*-Claude-Code family. The general-purpose `/grab` and `/share-prompt` live in [LibreSessionFlow](https://github.com/HermeticOrmus/LibreSessionFlow-Claude-Code); the `/grab` here is the WhatsApp-specific variant.
+Part of the Libre-*-Claude-Code family. The general-purpose `/grab` and `/share-prompt` live in [LibreSessionFlow](https://github.com/Ormus-Solutions/LibreSessionFlow-Claude-Code); the `/grab` here is the WhatsApp-specific variant.
 
 ## Feedback
 
-Starred this? Tell us what worked and what is missing: [open a feedback issue](https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code/issues/new?template=feedback.yml). Every piece of feedback gets an answer, and changes that come from it are credited in the release notes.
+Starred this? Tell us what worked and what is missing: [open a feedback issue](https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code/issues/new?template=feedback.yml). Every piece of feedback gets an answer, and changes that come from it are credited in the release notes.
 
 ## Contribute
 
 - Cracks we found and sealed: [LEDGER.md](LEDGER.md). The open rows are work anyone can pick up.
 - Pick up the next piece of work from the [Menu](pantry/MENU.md): each item has a Done-when anyone can check, keeps sending draft first and consent first, and cites the research in [`pantry/`](pantry/).
-- New here? Start with the [good first issues](https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code/contribute).
-- Claude picked the wrong plugin? File a [routing miss](https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code/issues/new?template=routing-miss.yml). Want a new plugin? Open a [plugin proposal](https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code/issues/new?template=plugin-proposal.yml). Anything else goes in a [feedback issue](https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code/issues/new?template=feedback.yml).
-- Show what you built in [Discussions](https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code/discussions). The full guide is in [CONTRIBUTING.md](CONTRIBUTING.md#ways-to-contribute).
+- New here? Start with the [good first issues](https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code/contribute).
+- Claude picked the wrong plugin? File a [routing miss](https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code/issues/new?template=routing-miss.yml). Want a new plugin? Open a [plugin proposal](https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code/issues/new?template=plugin-proposal.yml). Anything else goes in a [feedback issue](https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code/issues/new?template=feedback.yml).
+- Show what you built in [Discussions](https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code/discussions). The full guide is in [CONTRIBUTING.md](CONTRIBUTING.md#ways-to-contribute).
 
 ## Contributing
 

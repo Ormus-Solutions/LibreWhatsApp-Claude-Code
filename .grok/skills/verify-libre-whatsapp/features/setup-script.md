@@ -12,7 +12,7 @@ A user who cloned LibreWhatsApp-Claude-Code runs `./setup.sh` to register the ch
 
 ## How to get to it (user POV)
 
-- `git clone https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code.git`, then `cd LibreWhatsApp-Claude-Code` and `./setup.sh`.
+- `git clone https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code.git`, then `cd LibreWhatsApp-Claude-Code` and `./setup.sh`.
 - `./setup.sh --list`, `./setup.sh --only pull`, `./setup.sh --grok`, `./setup.sh --uninstall`.
 - `./setup.sh --help` prints the options.
 

@@ -11,7 +11,7 @@ A user installs LibreWhatsApp-Claude-Code plugins with the Grok Build CLI, which
 
 ## How to get to it (user POV)
 
-- From a terminal: `grok plugin marketplace add HermeticOrmus/LibreWhatsApp-Claude-Code`, then `grok plugin install pull@LibreWhatsApp-Claude-Code --trust`.
+- From a terminal: `grok plugin marketplace add Ormus-Solutions/LibreWhatsApp-Claude-Code`, then `grok plugin install pull@LibreWhatsApp-Claude-Code --trust`.
 - From a clone: `grok plugin marketplace add <checkout>`, then `grok plugin install pull@<checkout folder name> --trust`.
 
 ## Driving it with control-libre-whatsapp
