@@ -7,7 +7,7 @@ From clone to reading a chat in about five minutes.
 Inside Claude Code:
 
 ```
-/plugin marketplace add HermeticOrmus/LibreWhatsApp-Claude-Code
+/plugin marketplace add Ormus-Solutions/LibreWhatsApp-Claude-Code
 /plugin install pull@libre-whatsapp
 /plugin install push@libre-whatsapp
 ```
@@ -15,7 +15,7 @@ Inside Claude Code:
 Or from a clone:
 
 ```bash
-git clone https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code.git ~/projects/LibreWhatsApp-Claude-Code
+git clone https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code.git ~/projects/LibreWhatsApp-Claude-Code
 cd ~/projects/LibreWhatsApp-Claude-Code
 ./setup.sh
 ```
@@ -25,12 +25,12 @@ cd ~/projects/LibreWhatsApp-Claude-Code
 ### Install in Grok Build
 
 ```bash
-grok plugin marketplace add HermeticOrmus/LibreWhatsApp-Claude-Code
+grok plugin marketplace add Ormus-Solutions/LibreWhatsApp-Claude-Code
 grok plugin install pull@LibreWhatsApp-Claude-Code --trust
 grok plugin install push@LibreWhatsApp-Claude-Code --trust
 ```
 
-Or one plugin straight from its folder: `grok plugin install HermeticOrmus/LibreWhatsApp-Claude-Code#plugins/pull --trust`. From a clone, `./setup.sh --grok` installs all four into Grok Build, and the registry below is the same file. Two limits are known and tracked in [LEDGER.md](LEDGER.md): the commands read their skill and helper scripts through `${CLAUDE_PLUGIN_ROOT}`, which Grok Build documents for hooks only, so they have not been verified in a live Grok session yet; and LibreSessionFlow also ships a plugin named `grab`, which a bare `grok plugin uninstall grab` cannot tell apart from this one.
+Or one plugin straight from its folder: `grok plugin install Ormus-Solutions/LibreWhatsApp-Claude-Code#plugins/pull --trust`. From a clone, `./setup.sh --grok` installs all four into Grok Build, and the registry below is the same file. Two limits are known and tracked in [LEDGER.md](LEDGER.md): the commands read their skill and helper scripts through `${CLAUDE_PLUGIN_ROOT}`, which Grok Build documents for hooks only, so they have not been verified in a live Grok session yet; and LibreSessionFlow also ships a plugin named `grab`, which a bare `grok plugin uninstall grab` cannot tell apart from this one.
 
 ## 2. Pick a provider
 

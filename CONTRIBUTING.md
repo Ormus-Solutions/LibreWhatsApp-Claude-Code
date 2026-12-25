@@ -8,15 +8,15 @@ Everything here stays draft first and consent first: Claude drafts, you see a pr
 
 ### Take a Menu item
 
-[`pantry/MENU.md`](pantry/MENU.md) lists the next pieces of work, each with a Done-when anyone can check, and names one as up next. The research behind it lives in [`pantry/`](pantry/). Open items are also filed as issues with the [`menu` label](https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code/issues?q=is%3Aopen+label%3Amenu), and smaller ones show up under [good first issues](https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code/contribute). To claim one, comment on the issue that you are taking it, then open a pull request that says `Closes #N`.
+[`pantry/MENU.md`](pantry/MENU.md) lists the next pieces of work, each with a Done-when anyone can check, and names one as up next. The research behind it lives in [`pantry/`](pantry/). Open items are also filed as issues with the [`menu` label](https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code/issues?q=is%3Aopen+label%3Amenu), and smaller ones show up under [good first issues](https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code/contribute). To claim one, comment on the issue that you are taking it, then open a pull request that says `Closes #N`.
 
 ### Report or fix a routing miss
 
-Every command and skill has a `description` that tells Claude when to use it. When you asked in plain words ("what did the team say?", "draft a reply", "copy the command they sent") and Claude picked the wrong plugin, or none, open a [routing miss](https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code/issues/new?template=routing-miss.yml) with the prompt you used, with real names, numbers and ids replaced. The fix is usually a sharper `description` in `plugins/<name>/skills/<skill-name>/SKILL.md`, which makes it a good first pull request.
+Every command and skill has a `description` that tells Claude when to use it. When you asked in plain words ("what did the team say?", "draft a reply", "copy the command they sent") and Claude picked the wrong plugin, or none, open a [routing miss](https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code/issues/new?template=routing-miss.yml) with the prompt you used, with real names, numbers and ids replaced. The fix is usually a sharper `description` in `plugins/<name>/skills/<skill-name>/SKILL.md`, which makes it a good first pull request.
 
 ### Propose or build a plugin
 
-Open a [plugin proposal](https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code/issues/new?template=plugin-proposal.yml) first, so the job it does and its Done-when are agreed before you build. A plugin here has this layout (details in [Plugin layout](#plugin-layout) below):
+Open a [plugin proposal](https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code/issues/new?template=plugin-proposal.yml) first, so the job it does and its Done-when are agreed before you build. A plugin here has this layout (details in [Plugin layout](#plugin-layout) below):
 
 ```text
 plugins/<name>/.claude-plugin/plugin.json   name, version, description, author, homepage, repository, license, keywords
@@ -35,7 +35,7 @@ The docs are English only. Translations of `QUICK_START.md`, `TROUBLESHOOTING.md
 
 ### Share what you built
 
-Wired a new provider, ran the Discord or email channel against a real server, or built a workflow on `/pull` and `/push`? Post it in [Discussions](https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code/discussions) under Show and tell, with real numbers, ids and message text replaced, or send it as a [feedback issue](https://github.com/HermeticOrmus/LibreWhatsApp-Claude-Code/issues/new?template=feedback.yml).
+Wired a new provider, ran the Discord or email channel against a real server, or built a workflow on `/pull` and `/push`? Post it in [Discussions](https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code/discussions) under Show and tell, with real numbers, ids and message text replaced, or send it as a [feedback issue](https://github.com/Ormus-Solutions/LibreWhatsApp-Claude-Code/issues/new?template=feedback.yml).
 
 ### Test your change locally
 

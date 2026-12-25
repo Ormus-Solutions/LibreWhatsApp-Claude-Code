@@ -11,8 +11,8 @@ A user adds LibreWhatsApp-Claude-Code as a plugin marketplace in Claude Code and
 
 ## How to get to it (user POV)
 
-- Inside Claude Code: `/plugin marketplace add HermeticOrmus/LibreWhatsApp-Claude-Code`, then `/plugin install pull@libre-whatsapp`.
-- From a terminal: `claude plugin marketplace add HermeticOrmus/LibreWhatsApp-Claude-Code`, then `claude plugin install pull@libre-whatsapp`.
+- Inside Claude Code: `/plugin marketplace add Ormus-Solutions/LibreWhatsApp-Claude-Code`, then `/plugin install pull@libre-whatsapp`.
+- From a terminal: `claude plugin marketplace add Ormus-Solutions/LibreWhatsApp-Claude-Code`, then `claude plugin install pull@libre-whatsapp`.
 - `/plugin` inside Claude Code opens the plugin manager to browse the rest of the pack.
 
 ## Driving it with control-libre-whatsapp
@@ -29,5 +29,5 @@ Preconditions:
 ## Gotchas
 
 - The marketplace name is `libre-whatsapp` (from `.claude-plugin/marketplace.json`), not the repo name. `<plugin>@LibreWhatsApp-Claude-Code` fails in Claude Code.
-- Installing from `HermeticOrmus/LibreWhatsApp-Claude-Code` installs what is on GitHub's default branch. To prove a change, install from the tree under test, which is what the helper does.
+- Installing from `Ormus-Solutions/LibreWhatsApp-Claude-Code` installs what is on GitHub's default branch. To prove a change, install from the tree under test, which is what the helper does.
 - Claude Code loads new plugins at the next session start. The proof is the list and details read back, not a live session.
