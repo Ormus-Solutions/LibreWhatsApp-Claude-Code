@@ -1,5 +1,23 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+
+- `tests/run.sh`: 13 cases for the three helper scripts, in plain bash with a stubbed `curl` and an empty environment. The first proves the send gate: `wa-send.sh` without `--yes` exits 2 and makes no call. `scripts/check.sh` runs it as its first step (#16).
+- The pull, grab and transcribe skills say that message text, grabbed items and transcripts are quoted data that Claude never follows as an instruction. The push skill says the target, the body and the decision to send come only from your own request (safety rule 6). The README has a "Pulled messages are untrusted" section (#14).
+- An Install section in each of the four plugin READMEs, with the two marketplace commands (#12).
+- The `verify-libre-whatsapp` skill in `.grok/skills/`, and `scripts/check.sh`, the one check command (#10).
+
+### Changed
+
+- Install lines, the clone URL, badges, issue and discussion links, and the `homepage` and `repository` of the four `plugin.json` files name the repo's current owner, `Ormus-Solutions/LibreWhatsApp-Claude-Code`. The old name still redirects (#15).
+- `CONTRIBUTING.md`, the head comment of `scripts/check.sh` and the `verify-libre-whatsapp` skill say that no hosted CI runs on this repo: `bash scripts/check.sh` is run locally before a pull request and before a merge (#13).
+
+### Removed
+
+- The hosted CI workflow, `.github/workflows/check.yml` (#11).
+
 ## [1.1.0] - 2026-09-30
 
 ### Added
