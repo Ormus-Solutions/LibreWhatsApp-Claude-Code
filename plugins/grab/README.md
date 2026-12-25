@@ -13,6 +13,13 @@ Clipboard tools: `wl-copy`, `xclip` or `xsel`, `pbcopy`, or `clip.exe` on WSL. T
 
 `/pull` reads a chat into your view. `/grab` puts the next thing you would copy by hand — a shell command someone sent, a URL, a code block — straight onto the system clipboard.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreWhatsApp-Claude-Code
+/plugin install grab@libre-whatsapp
+```
+
 ## Usage
 
 ```
