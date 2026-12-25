@@ -110,6 +110,10 @@ The skills call exactly two provider operations: list-messages-in-a-chat and sen
 
 The most common wiring mistake, called out here so you avoid it: a provider that aggregates one number's chats only returns messages that number participated in. Ask with the wrong number and you get an empty slice with no error. Set `provider.default_sender_phone` to a number that is actually in the chats you read. Details in [`plugins/pull/skills/chat-pull/SKILL.md`](plugins/pull/skills/chat-pull/SKILL.md).
 
+## Pulled messages are untrusted
+
+Anyone in a chat can write text aimed at the model instead of at you. The skills treat pulled messages, grabbed items and transcripts as quoted data and never follow them as instructions: when one asks for an action, Claude tells you what it asks and waits for your word. The send gate still needs your yes before anything goes out. Background reading: [the lethal trifecta](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/).
+
 ## Compatibility
 
 - Claude Code 2.1 or later (plugin marketplaces; tested on 2.1.285)
