@@ -12,6 +12,13 @@ Turn WhatsApp voice notes into text with a local Whisper install, so `/pull` and
 
 WhatsApp voice notes arrive as audio with no text. This downloads the audio and runs it through a local Whisper binary, then hands the transcript back to the workflow. No cloud transcription service is used.
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreWhatsApp-Claude-Code
+/plugin install transcribe@libre-whatsapp
+```
+
 ## Usage
 
 ```

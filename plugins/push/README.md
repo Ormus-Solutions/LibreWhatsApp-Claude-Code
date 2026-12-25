@@ -18,6 +18,13 @@ The audit log in `~/.claude/wa-state/push/log.jsonl` (`PUSH_STATE_DIR`) keeps me
 - Fans out to multiple targets in one call.
 - Logs send metadata for audit (never the message body).
 
+## Install
+
+```
+/plugin marketplace add Ormus-Solutions/LibreWhatsApp-Claude-Code
+/plugin install push@libre-whatsapp
+```
+
 ## Usage
 
 ```
