@@ -1,0 +1,17 @@
+{
+  "messages": [
+    {
+      "message_id": "fixture-1",
+      "chat_id": "123456789@c.us",
+      "from_me": false,
+      "body": "fixture message one"
+    },
+    {
+      "message_id": "fixture-2",
+      "chat_id": "123456789@c.us",
+      "from_me": true,
+      "body": "fixture message two"
+    }
+  ],
+  "count": 2
+}

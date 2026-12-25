@@ -1,0 +1,6 @@
+{
+  "provider": {
+    "default_sender_phone": "123456789",
+    "api_key_env": "WA_TEST_KEY"
+  }
+}

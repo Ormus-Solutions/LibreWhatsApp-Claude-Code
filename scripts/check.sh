@@ -15,6 +15,9 @@ SCRATCH="$(mktemp -d)"
 trap 'rm -rf "$SCRATCH"' EXIT
 step() { printf '\n== %s\n' "$*"; }
 
+step "Helper scripts: the send gate and the fallbacks"
+bash tests/run.sh
+
 step "Claude Code: the marketplace manifest validates"
 claude plugin validate .
 
