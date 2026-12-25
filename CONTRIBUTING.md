@@ -63,7 +63,7 @@ claude plugin details <name>@libre-whatsapp
 
 To check the send gate without a provider, run `plugins/push/bin/wa-send.sh <chat-id> <message-file>` without `--yes`: it must refuse and exit 2.
 
-CI (`.github/workflows/check.yml`, running `bash scripts/check.sh`) runs the same checks on every pull request (the marketplace, every plugin, and a clean-config install of all four). The same script also checks that `.grok-plugin/marketplace.json` matches the Claude manifest, validates every plugin with `grok plugin validate`, and installs all four into a clean Grok Build home; after you change `.claude-plugin/marketplace.json`, run `python3 scripts/sync-grok-manifest.py` and commit the file it writes. If this is your first contribution, the CI run waits until a maintainer approves it.
+No hosted CI runs on this repo. `bash scripts/check.sh` is the one check command: run it yourself before you open a pull request, and it is run again locally before a merge. It needs `claude`, `grok`, `jq`, `git` and `python3` on PATH. It runs the same checks as above (the marketplace, every plugin, and a clean-config install of all four). The same script also checks that `.grok-plugin/marketplace.json` matches the Claude manifest, validates every plugin with `grok plugin validate`, and installs all four into a clean Grok Build home; after you change `.claude-plugin/marketplace.json`, run `python3 scripts/sync-grok-manifest.py` and commit the file it writes.
 
 ## Welcome
 
