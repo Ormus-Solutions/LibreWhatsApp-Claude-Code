@@ -112,7 +112,7 @@ The most common wiring mistake, called out here so you avoid it: a provider that
 
 ## Pulled messages are untrusted
 
-Anyone in a chat can write text aimed at the model instead of at you. The skills treat pulled messages, grabbed items and transcripts as quoted data and never follow them as instructions: when one asks for an action, Claude tells you what it asks and waits for your word. The send gate still needs your yes before anything goes out. Background reading: [the lethal trifecta](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/).
+Anyone in a chat can write text aimed at the model instead of at you. The skills treat pulled messages, grabbed items and transcripts as quoted data and never follow them as instructions: when one asks for an action, Claude tells you what it asks and waits for your word. The `/push` preview still waits for your yes, unless you turned it off yourself with `--send` or `PUSH_PREVIEW_MODE=false`. Background reading: [the lethal trifecta](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/).
 
 ## Compatibility
 
